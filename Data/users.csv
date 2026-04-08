@@ -1,0 +1,6 @@
+FirstName,LastName,Department,JobTitle,Manager,OU
+John,Smith,IT,Helpdesk Technician,administrator,"OU=IT,DC=kdlab,DC=local"
+Jane,Doe,Finance,Accountant,administrator,"OU=Finance,DC=kdlab,DC=local"
+Michael,Johnson,HR,HR Coordinator,administrator,"OU=HR,DC=kdlab,DC=local"
+Sarah,Williams,IT,Systems Administrator,administrator,"OU=IT,DC=kdlab,DC=local"
+David,Brown,Finance,Finance Manager,administrator,"OU=Finance,DC=kdlab,DC=local"
